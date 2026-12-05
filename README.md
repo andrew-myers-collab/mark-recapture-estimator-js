@@ -1,5 +1,7 @@
 # mark-recapture-estimator-js
 
+[![ci](https://github.com/andrew-myers-collab/mark-recapture-estimator-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/mark-recapture-estimator-js/actions/workflows/ci.yml)
+
 Field crews often compute closed-population estimates by hand or in ad hoc spreadsheets, and the small-sample bias and the confidence limits are easy to get wrong. This tool reads capture records, computes Lincoln-Petersen, Chapman, and Schnabel estimates with stated confidence limits, and checks the data for errors that make an estimate invalid. It is a JavaScript (Node) port of the Python tool `mark-recapture-estimator`, with the same rules, rounding, rule IDs, and exit codes. No npm dependency.
 
 ## Quick start
