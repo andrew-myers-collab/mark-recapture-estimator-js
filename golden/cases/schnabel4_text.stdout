@@ -1,0 +1,8 @@
+session    C_t   R_t    M_t  C_t x M_t
+S1          40     0      0          0
+S2          45     6     40       1800
+S3          50    12     79       3950
+S4          42    14    117       4914
+Raw S / R = 333.2  (S = 10664, R = 32)
+Schnabel N = 323.2  95% CI 231.0 .. 465.9 (poisson, R = 32)
+Minimum known alive 145

@@ -1,0 +1,56 @@
+{
+  "sessions": [
+    {
+      "session": "S1",
+      "caught": 45,
+      "recaptured": 0,
+      "marked": 0,
+      "cxm": 0
+    },
+    {
+      "session": "S2",
+      "caught": 41,
+      "recaptured": 3,
+      "marked": 45,
+      "cxm": 1845
+    },
+    {
+      "session": "S3",
+      "caught": 42,
+      "recaptured": 13,
+      "marked": 83,
+      "cxm": 3486
+    },
+    {
+      "session": "S4",
+      "caught": 57,
+      "recaptured": 25,
+      "marked": 112,
+      "cxm": 6384
+    },
+    {
+      "session": "S5",
+      "caught": 55,
+      "recaptured": 26,
+      "marked": 144,
+      "cxm": 7920
+    }
+  ],
+  "s": 19635,
+  "r": 67,
+  "level": 0.95,
+  "ci_method": "normal",
+  "schnabel": 288.75,
+  "raw": 293.05970149253733,
+  "ci_low": 233.62959333504392,
+  "ci_high": 377.9107749797286,
+  "mka": 173,
+  "clamped": false,
+  "findings": [
+    {
+      "code": "MRC010",
+      "severity": "info",
+      "message": "per-session estimates trend by more than 50% (closure doubt): S2 615.0, S3 268.2, S4 255.4, S5 304.6"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+== history_char.csv
+MRC006 error: DEMO-A0002: history '01201' has a character other than 0/1
+== history_dup.csv
+MRC007 error: duplicate animal_id DEMO-A0001
+== history_length.csv
+MRC006 error: DEMO-A0002: history length 4 differs from 5
+== history_removed.csv
+MRC008 error: DEMO-A0001: seen after removal in session 2
+== negative.csv
+MRC002 error: S2: caught = '-5' is not a non-negative integer
+== one_session.csv
+MRC003 error: 1 session(s); at least 2 needed
+== r_gt_c.csv
+MRC001 error: S2: recaptured 45 > caught 40
+== r_small.csv
+MRC005 warning: R = 4 < 7; Chapman bias is not negligible
+== r_zero.csv
+MRC004 warning: R = 0; the estimate and the upper limit are not defined (n/a)
+== released_gt_caught.csv
+MRC009 warning: S1: released_marked 60 > caught 50

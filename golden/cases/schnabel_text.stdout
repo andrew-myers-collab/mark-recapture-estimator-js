@@ -1,0 +1,9 @@
+session    C_t   R_t    M_t  C_t x M_t
+S1          40     0      0          0
+S2          45     6     40       1800
+S3          50    12     79       3950
+S4          42    14    117       4914
+S5          48    20    145       6960
+Raw S / R = 338.9  (S = 17624, R = 52)
+Schnabel N = 332.5  95% CI 262.5 .. 453.5 (normal, R = 52)
+Minimum known alive 173

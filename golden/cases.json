@@ -1,0 +1,438 @@
+[
+ {
+  "name": "petersen_text",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/petersen.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "petersen_json",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/petersen.csv",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "format": "json"
+ },
+ {
+  "name": "petersen_csv",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/petersen.csv",
+   "--format",
+   "csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "petersen_normal",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/petersen.csv",
+   "--ci",
+   "normal",
+   "--level",
+   "0.99"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "petersen_level90",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/petersen.csv",
+   "--level",
+   "0.9",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "format": "json"
+ },
+ {
+  "name": "schnabel_text",
+  "args": [
+   "schnabel",
+   "--counts",
+   "samples/schnabel.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "schnabel_json",
+  "args": [
+   "schnabel",
+   "--counts",
+   "samples/schnabel.csv",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "format": "json"
+ },
+ {
+  "name": "schnabel_csv",
+  "args": [
+   "schnabel",
+   "--counts",
+   "samples/schnabel.csv",
+   "--format",
+   "csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "schnabel_poisson",
+  "args": [
+   "schnabel",
+   "--counts",
+   "samples/schnabel.csv",
+   "--ci",
+   "poisson",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "format": "json"
+ },
+ {
+  "name": "schnabel4_text",
+  "args": [
+   "schnabel",
+   "--counts",
+   "samples/schnabel4.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "schnabel_history_counts",
+  "args": [
+   "schnabel",
+   "--counts",
+   "samples/history_counts.csv",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "format": "json"
+ },
+ {
+  "name": "schnabel_history_json",
+  "args": [
+   "schnabel",
+   "--history",
+   "samples/history.csv",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "format": "json"
+ },
+ {
+  "name": "petersen_history_default",
+  "args": [
+   "petersen",
+   "--history",
+   "samples/history.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "petersen_history_window",
+  "args": [
+   "petersen",
+   "--history",
+   "samples/history.csv",
+   "--first",
+   "S2",
+   "--second",
+   "S4",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "format": "json"
+ },
+ {
+  "name": "petersen_counts_window",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/history_counts.csv",
+   "--first",
+   "S3",
+   "--second",
+   "S5"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "check_history_clean",
+  "args": [
+   "check",
+   "--history",
+   "samples/history.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "check_counts_clean",
+  "args": [
+   "check",
+   "--counts",
+   "samples/petersen.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "check_schnabel_clean",
+  "args": [
+   "check",
+   "--counts",
+   "samples/schnabel.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "check_defects_folder",
+  "args": [
+   "check",
+   "--counts",
+   "samples/defects"
+  ],
+  "exit": 1,
+  "format": "text"
+ },
+ {
+  "name": "check_samples_folder",
+  "args": [
+   "check",
+   "--counts",
+   "samples"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "plan_default",
+  "args": [
+   "plan",
+   "--guess",
+   "500",
+   "--marked",
+   "100"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "plan_level90",
+  "args": [
+   "plan",
+   "--guess",
+   "1000",
+   "--marked",
+   "50",
+   "--level",
+   "0.9"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "defect_r_zero",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/defects/r_zero.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "defect_r_small",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/defects/r_small.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "defect_r_gt_c",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/defects/r_gt_c.csv"
+  ],
+  "exit": 1,
+  "format": "text"
+ },
+ {
+  "name": "defect_negative",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/defects/negative.csv"
+  ],
+  "exit": 1,
+  "format": "text"
+ },
+ {
+  "name": "defect_one_session",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/defects/one_session.csv"
+  ],
+  "exit": 1,
+  "format": "text"
+ },
+ {
+  "name": "defect_one_session_schnabel",
+  "args": [
+   "schnabel",
+   "--counts",
+   "samples/defects/one_session.csv"
+  ],
+  "exit": 1,
+  "format": "text"
+ },
+ {
+  "name": "defect_released",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/defects/released_gt_caught.csv"
+  ],
+  "exit": 0,
+  "format": "text"
+ },
+ {
+  "name": "defect_history_char",
+  "args": [
+   "petersen",
+   "--history",
+   "samples/defects/history_char.csv"
+  ],
+  "exit": 1,
+  "format": "text"
+ },
+ {
+  "name": "defect_history_dup",
+  "args": [
+   "petersen",
+   "--history",
+   "samples/defects/history_dup.csv"
+  ],
+  "exit": 1,
+  "format": "text"
+ },
+ {
+  "name": "defect_history_length",
+  "args": [
+   "petersen",
+   "--history",
+   "samples/defects/history_length.csv"
+  ],
+  "exit": 1,
+  "format": "text"
+ },
+ {
+  "name": "defect_history_removed",
+  "args": [
+   "petersen",
+   "--history",
+   "samples/defects/history_removed.csv"
+  ],
+  "exit": 1,
+  "format": "text"
+ },
+ {
+  "name": "usage_unknown_session",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/petersen.csv",
+   "--first",
+   "S9"
+  ],
+  "exit": 2,
+  "format": "text"
+ },
+ {
+  "name": "usage_order",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/history_counts.csv",
+   "--first",
+   "S3",
+   "--second",
+   "S2"
+  ],
+  "exit": 2,
+  "format": "text"
+ },
+ {
+  "name": "usage_bad_level",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/petersen.csv",
+   "--level",
+   "1.5"
+  ],
+  "exit": 2,
+  "format": "text"
+ },
+ {
+  "name": "usage_missing_file",
+  "args": [
+   "petersen",
+   "--counts",
+   "samples/nope.csv"
+  ],
+  "exit": 2,
+  "format": "text"
+ },
+ {
+  "name": "usage_plan_bad",
+  "args": [
+   "plan",
+   "--guess",
+   "10",
+   "--marked",
+   "20"
+  ],
+  "exit": 2,
+  "format": "text"
+ },
+ {
+  "name": "usage_no_command",
+  "args": [],
+  "exit": 2,
+  "format": "text"
+ }
+]

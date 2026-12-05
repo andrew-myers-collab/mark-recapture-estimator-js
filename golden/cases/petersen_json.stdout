@@ -1,0 +1,16 @@
+{
+  "m": 120,
+  "c": 100,
+  "r": 25,
+  "level": 0.95,
+  "ci_method": "poisson",
+  "mka": 195,
+  "lincoln_petersen": 480.0,
+  "chapman": 469.03846153846155,
+  "variance": 4770.689513477975,
+  "se": 69.07017817754617,
+  "ci_low": 321.4118723518257,
+  "ci_high": 710.4049906810972,
+  "clamped": false,
+  "findings": []
+}

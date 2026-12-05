@@ -1,0 +1,50 @@
+{
+  "sessions": [
+    {
+      "session": "S1",
+      "caught": 40,
+      "recaptured": 0,
+      "marked": 0,
+      "cxm": 0
+    },
+    {
+      "session": "S2",
+      "caught": 45,
+      "recaptured": 6,
+      "marked": 40,
+      "cxm": 1800
+    },
+    {
+      "session": "S3",
+      "caught": 50,
+      "recaptured": 12,
+      "marked": 79,
+      "cxm": 3950
+    },
+    {
+      "session": "S4",
+      "caught": 42,
+      "recaptured": 14,
+      "marked": 117,
+      "cxm": 4914
+    },
+    {
+      "session": "S5",
+      "caught": 48,
+      "recaptured": 20,
+      "marked": 145,
+      "cxm": 6960
+    }
+  ],
+  "s": 17624,
+  "r": 52,
+  "level": 0.95,
+  "ci_method": "poisson",
+  "schnabel": 332.52830188679246,
+  "raw": 338.9230769230769,
+  "ci_low": 254.71490770997806,
+  "ci_high": 442.41292854193733,
+  "mka": 173,
+  "clamped": false,
+  "findings": []
+}
